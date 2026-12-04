@@ -1,0 +1,4 @@
+# this is a transpiled Skip Lite module, bridged to native Swift for Skip Fuse callers
+skip:
+  mode: 'transpiled'
+  bridging: true

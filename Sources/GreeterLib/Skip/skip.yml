@@ -1,0 +1,4 @@
+# this is a natively-compiled Skip Fuse module, bridged to Kotlin
+skip:
+  mode: 'native'
+  bridging: true
